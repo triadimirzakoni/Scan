@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://properhub.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}

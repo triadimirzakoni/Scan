@@ -54,3 +54,54 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #35497a;
 }
+
+/* ---- promo PROPER Hub ("AI invasion") ---- */
+.hazard {
+  background: repeating-linear-gradient(-45deg, #ff3b5c 0 12px, #0a1020 12px 24px);
+  background-size: 34px 100%;
+  animation: hazard 1s linear infinite;
+}
+@keyframes hazard {
+  to {
+    background-position-x: 34px;
+  }
+}
+.animate-alarm {
+  animation: alarm 1.6s ease-in-out infinite;
+}
+@keyframes alarm {
+  0%,
+  100% {
+    box-shadow: 0 0 18px -4px rgba(255, 59, 92, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 44px 4px rgba(255, 59, 92, 0.85);
+  }
+}
+.animate-blink {
+  animation: blink 1.2s steps(2, start) infinite;
+}
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
+.glitch {
+  animation: glitch 2.4s infinite;
+}
+@keyframes glitch {
+  0%,
+  86%,
+  100% {
+    text-shadow: 2px 0 #ff3b5c, -2px 0 #5b9cff;
+    transform: translate(0);
+  }
+  89% {
+    text-shadow: -6px 0 #ff3b5c, 6px 0 #5b9cff;
+    transform: translate(3px, -1px);
+  }
+  93% {
+    text-shadow: 5px 0 #ff3b5c, -5px 0 #5b9cff;
+    transform: translate(-3px, 1px);
+  }
+}

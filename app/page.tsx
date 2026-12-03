@@ -13,7 +13,7 @@ import PreviewModal from "@/components/PreviewModal";
 import LivePreview from "@/components/LivePreview";
 import DraggablePanel from "@/components/DraggablePanel";
 import PagePickerModal from "@/components/PagePickerModal";
-import AnnouncementPopup from "@/components/AnnouncementPopup";
+import ProperhubPromo from "@/components/ProperhubPromo";
 import {
   PRESETS,
   type PageMode,
@@ -407,7 +407,7 @@ export default function Home() {
         />
       )}
 
-      <AnnouncementPopup />
+      <ProperhubPromo />
 
       {previewId && previewUrlRef.current && (
         <PreviewModal
